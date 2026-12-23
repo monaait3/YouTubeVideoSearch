@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Application Theme -->
+    <style name="Base.Theme.YouTubeVideoSearch"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/red_light</item>
+        <item name="colorOnPrimaryContainer">@color/red_dark</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/ink</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background Colors -->
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/secondary</item>
+        <item name="android:textColorHint">@color/hint_color</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/error_color</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status Bar -->
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Font -->
+        <item name="android:fontFamily">sans-serif</item>
+
+    </style>
+
+    <!-- Main Application Theme -->
+    <style name="Theme.YouTubeVideoSearch"
+        parent="Base.Theme.YouTubeVideoSearch" />
+
+</resources>

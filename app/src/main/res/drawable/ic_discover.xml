@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="125dp"
+    android:viewportWidth="136"
+    android:viewportHeight="106">
+
+    <!-- Light Background Circle -->
+    <path
+        android:fillColor="@color/red_light"
+        android:pathData="M17,53
+        a49,49 0,1 0,98 0
+        a49,49 0,1 0,-98 0" />
+
+    <!-- Video Screen -->
+    <path
+        android:fillColor="@color/white"
+        android:strokeColor="@color/ink"
+        android:strokeWidth="3"
+        android:pathData="M23,21
+        H93
+        Q102,21 102,30
+        V71
+        Q102,80 93,80
+        H23
+        Q14,80 14,71
+        V30
+        Q14,21 23,21
+        Z" />
+
+    <!-- Play Icon -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M48,35
+        L72,50
+        L48,65
+        Z" />
+
+    <!-- Search Handle -->
+    <path
+        android:strokeColor="@color/ink"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M103,79 L120,96" />
+
+    <!-- Search Circle -->
+    <path
+        android:fillColor="@color/white"
+        android:strokeColor="@color/accent"
+        android:strokeWidth="5"
+        android:pathData="M75,67
+        a17,17 0,1 0,34 0
+        a17,17 0,1 0,-34 0" />
+
+    <!-- Search Reflection -->
+    <path
+        android:strokeColor="@color/accent"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M84,67 Q84,60 91,59" />
+
+    <!-- Decorative Lines -->
+    <path
+        android:strokeColor="@color/accent"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M111,19 L118,12
+        M113,29 H124" />
+
+</vector>

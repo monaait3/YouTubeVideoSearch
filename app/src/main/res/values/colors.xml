@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="accent">#C5223F</color>
+    <color name="red_dark">#A71932</color>
+    <color name="red_light">#FCE8EC</color>
+
+    <!-- Background Colors -->
+    <color name="surface">#F5F6FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="search_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="ink">#1B2030</color>
+    <color name="secondary">#596175</color>
+    <color name="hint_color">#707789</color>
+
+    <!-- Borders and Dividers -->
+    <color name="line">#DBDFE9</color>
+    <color name="divider">#E8EAF0</color>
+
+    <!-- Button Colors -->
+    <color name="button_background">#C5223F</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="button_pressed">#A71932</color>
+
+    <!-- Video Card Colors -->
+    <color name="video_title">#1B2030</color>
+    <color name="channel_name">#C5223F</color>
+    <color name="video_description">#596175</color>
+    <color name="publish_time">#646B7D</color>
+
+    <!-- Status Colors -->
+    <color name="error_color">#C62828</color>
+    <color name="progress_color">#C5223F</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+</resources>

@@ -1,0 +1,65 @@
+<resources>
+
+    <!-- Application Name -->
+    <string name="app_name">YouTube Video Search</string>
+
+    <!-- Main Screen -->
+    <string name="heading">YouTube Search</string>
+    <string name="hint">Search for videos...</string>
+    <string name="search">Search</string>
+
+    <!-- Sorting -->
+    <string name="sort">Sort by</string>
+
+    <string-array name="sort_labels">
+        <item>Relevance</item>
+        <item>Most viewed</item>
+        <item>Top rated</item>
+        <item>Newest</item>
+    </string-array>
+
+    <!-- Welcome Screen -->
+    <string name="welcome">What would you like to watch?</string>
+
+    <string name="start">Enter a topic or a video title to search YouTube.</string>
+
+    <!-- Loading -->
+    <string name="loading">Searching YouTube...</string>
+
+    <!-- Search Results -->
+    <string name="results">Results (%1$d)</string>
+
+    <string name="no_results">No videos found</string>
+
+    <string name="try_again">Try a different title or a shorter phrase.</string>
+
+    <!-- Error Messages -->
+    <string name="empty_query">Please enter a search term.</string>
+
+    <string name="error">Search unavailable</string>
+
+    <string name="network">Please check your internet connection and try again.</string>
+
+    <string name="server">Unable to retrieve videos. Please try again later.</string>
+
+    <!-- API Key -->
+    <string name="key_missing">Please enter your YouTube API key.</string>
+
+    <string name="key_invalid">The API key is invalid or expired.</string>
+
+    <string name="key_hint">YouTube API Key</string>
+
+    <string name="key_change">Enter API Key</string>
+
+    <string name="access">Access denied. Please check your API key permissions.</string>
+
+    <string name="quota">API request limit reached. Please try again later.</string>
+
+    <!-- Video Information -->
+    <string name="no_description">No description available.</string>
+
+    <string name="no_time">Publish time unavailable.</string>
+
+    <string name="no_player">Unable to open this video.</string>
+
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#50FFFFFF">
+
+    <item>
+
+        <shape android:shape="rectangle">
+
+            <!-- Button Background -->
+            <solid android:color="@color/button_background" />
+
+            <!-- Rounded Corners -->
+            <corners android:radius="14dp" />
+
+            <!-- Internal Spacing -->
+            <padding
+                android:left="18dp"
+                android:right="18dp"
+                android:top="10dp"
+                android:bottom="10dp" />
+
+        </shape>
+
+    </item>
+
+</ripple>
